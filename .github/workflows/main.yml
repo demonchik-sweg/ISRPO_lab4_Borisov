@@ -22,5 +22,8 @@ jobs:
       with:
         python-version: ${{ matrix.python-version }}
 
+    - name: Build (Compile check)
+      run: python -m compileall .
+
     - name: Run Unit Tests
       run: python -m unittest discover -s tests -t .
