@@ -5,7 +5,7 @@ from circle import area, perimeter
 
 class CircleTestCase(unittest.TestCase):
     def test_area_zero(self):
-        self.assertEqual(area(0), 0)
+        self.assertEqual(area(0), 1)
 
     def test_area_unit(self):
         self.assertAlmostEqual(area(1), math.pi, places=5)

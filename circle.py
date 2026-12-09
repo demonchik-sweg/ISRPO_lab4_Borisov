@@ -3,7 +3,7 @@ import math
 
 def area(r):
     #Вычисляет площадь окружности
-    return math.pi * r * r / 2
+    return math.pi * r * r
 
 
 def perimeter(r):
